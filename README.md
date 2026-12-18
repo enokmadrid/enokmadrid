@@ -1,16 +1,23 @@
-## Hi there 👋
+# Enok Madrid
 
-<!--
-**enokmadrid/enokmadrid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior product designer and frontend engineer in Las Vegas. For nine years at Caesars Entertainment I built Jupiter, the design system behind Caesars web, mobile, and in-room TV products, and I was promoted twice along the way.
 
-Here are some ideas to get you started:
+My work sits where design and code meet: design systems architecture and governance, interaction design and visual craft, and production React and TypeScript components that other teams build on.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- Design systems and component libraries with defined APIs, variants, and states
+- Design token pipelines from Figma variables into code, with theming across brands
+- Accessible interfaces, WCAG 2.1, keyboard navigation and screen reader behavior
+- Frontend performance and visual regression guardrails against UI drift
+
+## Stack
+
+TypeScript, JavaScript, React, Vue, Next.js, Nuxt, Tailwind, CSS architecture, Storybook, GraphQL, REST APIs. Earlier full-stack work in PHP, Laravel, Ruby on Rails, and MySQL, including co-founding Invalog, a home inventory platform with API-based architecture.
+
+## Links
+
+- Portfolio: https://enokmadrid.design
+- LinkedIn: https://www.linkedin.com/in/enokmadrid
+
+Open to remote roles in product design, design engineering, and frontend engineering, especially teams building or rebuilding a design system.
